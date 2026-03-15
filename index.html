@@ -1,66 +1,124 @@
 <!DOCTYPE html>
 <html>
 	<head>
-		<title>About Me</title>
+		<title>Iitekol</title>
 		<meta name="generator" content="BBEdit 14.5" />
 		
-		<link rel="stylesheet" type="text/css" href="styles/styles.css" />
+		<link rel="stylesheet" type="text/css" href="styles/style.css" />
+		
 		<link rel="preconnect" href="https://fonts.googleapis.com">
 		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-		<link href="https://fonts.googleapis.com/css2?family=Alkalami&family=Source+Sans+Pro&display=swap" rel="stylesheet">
+		<link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@600&family=Trispace&display=swap" rel="stylesheet">
 		
 		
-	<!-- internal stylesheet -->
-	<style>
+		<style>
 		
-		
-		img{
-			margin: auto;
+		.footer {
+		border-top: 2px solid #4a4037;
+		width:80%;
+		text-align: center;
+		position: fixed;
+		bottom:0px;
+		left:10%;
 		}
 		
-		p{
-			background-color: lightpink;
-			width: 80%
+		/* Responsive layout */
+		@media (max-width: 1000px) {
+		.radio-group{
+			display:flex;
+			position:fixed;
+			margin-left:10%;
+			margin-right:10%;
+			margin-top:300px;
 			text-align:center;
-		}
+			justify-content: center;
+			gap:5px;
+			padding:15px;
+			line-height: 50px;
+			}
+
+		</style>
 		
-	</style>
-	
 	</head>
 	
 	
 	<body>
-	<h1>Welcome to Maria's space!</h1>
-	
-	<br/>
-	
-	<img src="mySelf.jpg">
-	
-	<br/>
 	
 	
-	<p style="font-family: 'Alkalami', serif; size:20px;">I am <em>Maria Ma </em>from MCC. 
-	<br/> I am passionate in exploring the world in many different ways. 
-	<br/> I love films, film photography, drawing, and any other expression of arts.</p>
+	<!-- Header and Navigation -->
 	
-	<section>
-	<div id="whiteBox">
-	<p>Click links below to explore more about me! ;-)</p>
-	<br/>
+	<header>
+	<a href="https://i6.cims.nyu.edu/~lm4203/FinalProject/index.html"><img src="img/logo.png" alt="logo"></a>
+	</header>
+	
 	<nav>
-	<ul>
-		<li><a href="myDarkroom.html" target=“_blank”>My Darkroom</a></li>
-		<li><a href="myPrograms.html" target=“_blank”>My Programs</a></li>
-		<li><a href="myVideos.html" target=“_blank”>My Videos</a></li>
-	</ul>
+	<div id="mySidenav" class="sidenav">
+	  <a href="javascript:void(0)" class="closebtn" onclick="closeNav()">&times;</a>
+	  <a href="https://i6.cims.nyu.edu/~lm4203/FinalProject/index.html">Home</a>
+	  <!-- <a href="https://i6.cims.nyu.edu/~lm4203/FinalProject/about.html"">About</a> -->
+	  <a href="https://i6.cims.nyu.edu/~lm4203/FinalProject/miniprograms.html">Mini Programs</a>
+	  <a href="https://i6.cims.nyu.edu/~lm4203/FinalProject/photogallery.html">Photo Gallery</a>
+	  <a href="https://i6.cims.nyu.edu/~lm4203/FinalProject/videos.html">Videos</a>
+	  <a href="https://i6.cims.nyu.edu/~lm4203/FinalProject/webdesign.html">Web </br>Design</a>
+	  <!-- <a href="https://i6.cims.nyu.edu/~lm4203/FinalProject/contact.html">Contact</a> -->
+	</div>
+
+	<span style="font-size:10px;cursor:pointer" onclick="openNav()"><img src="img/homebutton.png" style="width:40px; position:fixed; right: 15px; top: 15px;" alt="homebutton"></span>
 	</nav>
-	<br/>
-	</section>
 	
+	<!-- Cube -->
+		
+	<div class="scene">
+  		<div class="cube">
+  			<div class="cube__face cube__face--front"><img src="img/logo.png" style="width:180px; position:absolute; left:12px; top: 72px;" alt="logo"></div>
+  			<div class="cube__face cube__face--back">Mini Programs</div>
+		    <div class="cube__face cube__face--right"><a href="https://i6.cims.nyu.edu/~lm4203/FinalProject/photogallery.html"><img src="img/photogallery.png" style="width:200px;" alt="photo gallery"></a></div>
+		    <div class="cube__face cube__face--left">Videos</div>
+		    <div class="cube__face cube__face--top">Web Design</div>
+		    <div class="cube__face cube__face--bottom"><h2 style="text-align: center; position: relative; bottom:40%;">Say hi!</h2><p style="font-size:12px; text-align: center; position: relative; bottom:75%; line-height: 20px; ">Mariamaliya1125@gmail.com</br>;-)</p></div>
+		  </div>
+	</div>
 	
-	<!-- footer -->
-	<hr />
-	<p style="background-color:lightpink; color: purple; margin:auto; width:10%;"> <a href="https://i6.cims.nyu.edu/~lm4203/" target=“_blank”>Homepage</a></p>
+
+	<!-- Cube Labels -->
+	<div class="radio-group">
+  		<label>
+    	<input type="radio" name="rotate-cube-side" value="front" checked /> About
+  		</label>
+  	</br>
+  		<label>
+  		<input type="radio" name="rotate-cube-side" value="right" /> Photo Gallery
+  		</label>
+  	</br>
+  		<label>
+    	<input type="radio" name="rotate-cube-side" value="back" /> Mini Programs
+  		</label>
+  	</br>
+  		<label>
+    	<input type="radio" name="rotate-cube-side" value="left" /> Videos
+  		</label>
+  	</br>
+  		<label>
+    	<input type="radio" name="rotate-cube-side" value="top" /> Web Design
+  		</label>
+  	</br>
+  		<label>
+    	<input type="radio" name="rotate-cube-side" value="bottom" /> Contact
+  		</label>
+	</div>
+
+
+	</br>
+	<!-- Footer -->
+
+	<footer class="footer">
+	<h6>Copyright © iitekol | Design by Maria Ma</h6>
+	</footer>
+	
+
 	
 	</body>
+	
+	<!-- Script -->
+    <script src="script.js"></script>
 </html>

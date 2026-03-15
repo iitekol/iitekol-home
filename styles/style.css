@@ -1,0 +1,183 @@
+/* External Stylesheet for My Portfolio */
+
+
+header img{
+    width:100px; 
+    margin:auto;
+    display:block;
+}
+
+body {
+	background-color: #eae9e3;
+	height:100%;
+	color: #4a4037;
+}
+
+.footer {
+	border-top: 2px solid #4a4037;
+	width:80%;
+	text-align: center;
+	margin: auto;
+}
+
+h1{
+	text-align:center;
+	font-size: 40px;
+	font-variant-caps: all-small-caps;
+	font-family: 'Mukta', sans-serif;
+}
+
+p {
+	font-family: 'Playfair Display', serif;
+	}
+	
+h6{
+	font-family: 'Mukta', sans-serif;
+	font-size:15px;
+	margin-left:20%;
+	margin-right:20%;
+	text-align: center;
+	}
+
+/* The side navigation menu */
+.sidenav {
+  height: 100%; /* 100% Full-height */
+  width: 0; /* 0 width - change this with JavaScript */
+  position: fixed; /* Stay in place */
+  z-index: 1; /* Stay on top */
+  top: 0; /* Stay at the top */
+  right: 0;
+  background-color: #4a4037; 
+  overflow-x: hidden; /* Disable horizontal scroll */
+  padding-top: 60px; /* Place content 60px from the top */
+  transition: 0.5s; /* 0.5 second transition effect to slide in the sidenav */
+}
+
+/* The navigation menu links */
+.sidenav a {
+  padding: 8px 8px 8px 32px;
+  text-decoration: none;
+  font-variant-caps: all-small-caps;
+  font-size: 20px;
+  text-align: left;
+  color: #ebebe3;
+  display: block;
+  transition: 0.3s;
+}
+
+/* When you mouse over the navigation links, change their color */
+.sidenav a:hover {
+  font-size: 25px;
+  transition: 0.3s;
+}
+
+/* Position and style the close button (top right corner) */
+.sidenav .closebtn {
+  position: absolute;
+  top: 5px;
+  right: 25px;
+  font-size: 25px;
+  margin-left: 50px;
+}
+
+/* On smaller screens, where height is less than 450px, change the style of the sidenav (less padding and a smaller font size) */
+@media screen and (max-height: 450px) {
+  .sidenav {padding-top: 15px;}
+  .sidenav a {font-size: 18px;}
+}
+
+/* 3D rotatable cube */
+.scene {
+  width: 200px;
+  height: 200px; 
+  display: block;
+  position: fixed;
+  left: 50%;
+  top: 45%;
+  transform: translate(-50%, -55%);
+  perspective: 400px;
+  
+}
+
+.cube {
+  width: 200px;
+  height: 200px;
+  position: relative;
+  transform-style: preserve-3d;
+  transform: translateZ(-100px);
+  transition: transform 1s;
+}
+
+.cube.show-front  { transform: translateZ(-100px) rotateY(   0deg); }
+.cube.show-right  { transform: translateZ(-100px) rotateY( -90deg); }
+.cube.show-back   { transform: translateZ(-100px) rotateY(-180deg); }
+.cube.show-left   { transform: translateZ(-100px) rotateY(  90deg); }
+.cube.show-top    { transform: translateZ(-100px) rotateX( -90deg); }
+.cube.show-bottom { transform: translateZ(-100px) rotateX(  90deg); }
+
+.cube__face {
+  position: absolute;
+  width: 200px;
+  height: 200px;
+  border: 2px solid black;
+  line-height: 200px;
+  font-size: 20px;
+  font-weight: bold;
+  color: #4a4037;
+  text-align: center;
+}
+
+.cube__face:link {
+ text-decoration: none; 
+}
+
+.cube__face:hover {
+  transition: 0.2s;
+}
+
+
+.cube__face--front  { background: #eae9e3}
+.cube__face--right  { background: #eae9e3 }
+.cube__face--back   { background: #eae9e3}
+.cube__face--left   { background: #eae9e3}
+.cube__face--top    { background: #eae9e3}
+.cube__face--bottom { background: #eae9e3}
+
+.cube__face--front  { transform: rotateY(  0deg) translateZ(100px); }
+.cube__face--right  { transform: rotateY( 90deg) translateZ(100px); }
+.cube__face--back   { transform: rotateY(180deg) translateZ(100px); }
+.cube__face--left   { transform: rotateY(-90deg) translateZ(100px); }
+.cube__face--top    { transform: rotateX( 90deg) translateZ(100px); }
+.cube__face--bottom { transform: rotateX(-90deg) translateZ(100px); }
+
+label { 
+	
+
+ }
+ 
+label:hover{
+color:white;
+transition: 0.2s;
+}
+ 
+input{
+position: fixed;
+opacity: 0;
+pointer-events: none;
+
+}
+
+.radio-group{
+display:block;
+position:fixed;
+right:0px;
+top: 45%;
+transform: translate(0, -55%);
+text-align:right;
+padding:15px;
+line-height: 50px;
+}
+
+
+
+

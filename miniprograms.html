@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<title>Mini Programs | Iitekol</title>
+		<meta name="generator" content="BBEdit 14.5" />
+		
+		<link rel="stylesheet" type="text/css" href="styles/style.css" />
+		
+		<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Mukta:wght@600&family=Playfair+Display&display=swap" rel="stylesheet">
+		
+		<style>
+		
+
+		/* Flexbox */
+
+		* {
+		  box-sizing: border-box;
+		}
+
+		.flex-container {
+		  display: flex;
+		  flex-wrap: wrap;
+		  font-size: 30px;
+		  text-align: center;
+		  margin-left: 10%;
+		  margin-right: 10%;
+		  font-size:20px;
+		}
+		
+		.flex-container a:link{
+		text-decoration: none;
+		color:#4a4037;
+		}
+		
+		.flex-container a:hover{
+		text-decoration: underline;
+		}
+		
+		.flex-container a:visited{
+		text-decoration: none;
+		color:#94948c;
+		}
+		
+		.flex-container img{
+			width:150px;
+			height: 280px;
+		}
+
+		.flex-item-left {
+		  display:flex;
+		  padding: 10px;
+		  flex: 30%;
+		  margin: 1%;
+		  text-align:left;
+		}
+
+		.flex-item-mid {
+		  display:flex;
+		  padding: 10px;
+		  flex: 30%;
+		  margin: 1%;
+		  text-align:left;
+		}
+
+		.flex-item-right {
+		  display:flex;
+		  padding: 10px;
+		  flex: 100%;
+		  margin: auto;
+		  justify-content: center;
+		  text-align:left;
+		  
+		}
+
+		/* Responsive layout - makes a one column-layout instead of a two-column layout */
+		@media (max-width: 800px) {
+		  .flex-item-right, .flex-item-left {
+			flex: 100%;
+		  }
+		}
+		
+		/*Video Format*/
+		.eventvideo {
+			margin-left: -230px;
+			margin-top: 34px;
+			object-fit: over;
+		}
+		
+		.gamevideo {
+			margin-left: -230.5px;
+			margin-top: 33.5px;
+			object-fit: over;
+			transform: scaleX(0.815);
+		}
+		
+		.polaroidvideo {
+			position:absolute;
+			margin-left: -1.5px;
+			margin-top: 38.5px;
+			object-fit: over;
+			transform: scaleY(1.060);
+			
+		}
+		
+		p {
+		font-family: 'Playfair Display', serif;
+		}
+		
+		h6{
+		font-family: 'Mukta', sans-serif;
+		font-size:15px;
+		margin-left:20%;
+		margin-right:20%;
+		text-align: center;
+		}
+		</style>
+		
+		
+	</head>
+	
+	
+	<body>
+	
+	
+	<!-- Header and Navigation -->
+	
+	<header>
+	<a href="https://i6.cims.nyu.edu/~lm4203/FinalProject/index.html"><img src="img/logo.png" alt="logo"></a>
+	<nav>
+	<div id="mySidenav" class="sidenav">
+	  <a href="javascript:void(0)" class="closebtn" onclick="closeNav()">&times;</a>
+	  <a href="https://i6.cims.nyu.edu/~lm4203/FinalProject/index.html">Home</a>
+	  <!-- <a href="https://i6.cims.nyu.edu/~lm4203/FinalProject/about.html"">About</a> -->
+	  <a href="https://i6.cims.nyu.edu/~lm4203/FinalProject/miniprograms.html">Mini Programs</a>
+	  <a href="https://i6.cims.nyu.edu/~lm4203/FinalProject/photogallery.html">Photo Gallery</a>
+	  <a href="https://i6.cims.nyu.edu/~lm4203/FinalProject/videos.html">Videos</a>
+	  <a href="https://i6.cims.nyu.edu/~lm4203/FinalProject/webdesign.html">Web </br>Design</a>
+	  <!-- <a href="https://i6.cims.nyu.edu/~lm4203/FinalProject/contact.html">Contact</a> -->
+	</div>
+
+	<span style="font-size:10px;cursor:pointer" onclick="openNav()"><img src="img/homebutton.png" style="width:40px; position:fixed; right: 15px; top: 15px;" alt="home button"></span>
+	</nav>
+	</header>
+	
+	
+	<main>
+	<h1>Mini Programs</h1>
+	<h6>an exhibition of my past P5js projects
+	</br> *hover on the screens to see the demostrations*</h6>
+	<div class="flex-container">
+  		<div class="flex-item-left">
+  			<img src="img/phoneframe.png" style="width:150px;" alt="phone frame">
+  				<!-- Video -->
+  				<div class="eventvideo">
+				<video width="312" height="211" onmouseover="this.play()" onmouseout="this.pause();">
+				<source src="video/eventvideo.mp4" type="video/mp4"></source>
+				</video>
+				</div>
+  			<img src="img/stroke.png" style="width:15px; height: 270px;" alt="stroke">
+  		    </br>
+  			<p><a href="https://editor.p5js.org/MariaMa/sketches/g_heLk6qb">Event of the Day</a> <br/><br/>is a mini program which makes suggestions for events based on your answer to several questions. It is an example of branching narrative with more than 9 choices at the end!</p>
+  		</div>
+  		
+  		<div class="flex-item-mid">
+  			<img src="img/phoneframe.png" style="width:150px;" alt="phone frame">
+  				<!-- Video -->
+  				<div class="gamevideo">
+				<video width="312" height="212" onmouseover="this.play()" onmouseout="this.pause();">
+				<source src="video/gamevideo.mp4" type="video/mp4"></source>
+				</video>
+				</div>
+  			<img src="img/stroke.png" style="width:15px; height: 270px;" alt="stroke">
+  			<p><a href="https://editor.p5js.org/MariaMa/sketches/wryUNwVxS">Dodge the Bomb!</a> <br/><br/>allows the user to control a spaceship by keys and dodging the bombs. If the spaceship doesn't get hitted for 15 seconds, the mission will complete.</p>
+  		</div>
+  		</br>
+  		
+  		<div class="flex-item-right">
+  			<img src="img/phoneframeH.png" style="width:400px; margin:auto;" alt="phone frame">
+  			<!-- Video -->
+  				<div class="polaroidvideo">
+				<video width="301.5" onmouseover="this.play()" onmouseout="this.pause();">
+				<source src="video/polaroidvideo.mp4" type="video/mp4"></source>
+				</video>
+				</div>
+  			</div>
+  			</br>
+  			<img src="img/strokeH.png" style="width: 400px; height:15px;margin:auto;" alt="stroke">
+  			<p style="padding-left:40px; padding-right:40px;"> <a href="https://iitekol.github.io/Polaroid-Time/">Polaroid Time!</a> <br/>This is an interactive webpage that allows you to explore the charm of Polaroid without having a Poalroid camera. In Polaroid Time!, you can play a mini game, visiting the frame shop with features like taking selfies, uploading/downloading images, and editing the photo frame.</p>
+  		</div>
+	
+	
+
+
+	</main>
+
+	</br>
+	<!-- Footer -->
+
+	<footer class="footer">
+	<h6>Copyright © iitekol | Design by Maria Ma</h6>
+	</footer>
+
+	
+	</body>
+	
+	<!-- Script -->
+    <script src="script.js"></script>
+</html>

@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<title>Web Design | Iitekol</title>
+		<meta name="generator" content="BBEdit 14.5" />
+		
+		<link rel="stylesheet" type="text/css" href="styles/style.css" />
+		
+		<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Mukta:wght@600&family=Playfair+Display&display=swap" rel="stylesheet">
+			
+		
+		<style>
+		
+
+		/* Flexbox */
+
+		* {
+		  box-sizing: border-box;
+		}
+
+		.flex-container {
+		  display: flex;
+		  flex-wrap: wrap;
+		  font-size: 30px;
+		  text-align: center;
+		
+		}
+		
+		.flex-container img{
+			display:flex;
+			width:150px;
+			height: 280px;
+		}
+
+		.flex-item-left {
+		  padding: 10px;
+		  flex: 30%;
+		  margin: 1%;
+		  font-size:20px;
+		}
+	
+
+		.flex-item-right {
+		  padding: 10px;
+		  flex: 30%;
+		  margin: 1%;
+		  font-size:20px;
+		}
+
+		.break {
+		  flex-basis: 100%;
+		  height: 0;
+		}
+		
+		.flex-container p{
+		margin-left:10%;
+		margin-right:10%;
+		}
+		
+		p{
+		font-family: 'Playfair Display', serif;
+		margin-left:30%;
+		margin-right:30%;
+		font-size:20px;
+		}
+		
+		/* Responsive layout - makes a one column-layout instead of a two-column layout */
+		@media (max-width: 800px) {
+		  .flex-item-right, .flex-item-left {
+			flex: 100%;
+		  }
+		}
+
+		</style>
+		
+		
+	</head>
+	
+	
+	<body>
+	
+	
+	<!-- Header and Navigation -->
+	
+	<header>
+	<a href="https://i6.cims.nyu.edu/~lm4203/FinalProject/index.html"><img src="img/logo.png" alt="logo"></a>
+	<nav>
+	<div id="mySidenav" class="sidenav">
+	  <a href="javascript:void(0)" class="closebtn" onclick="closeNav()">&times;</a>
+	  <a href="https://i6.cims.nyu.edu/~lm4203/FinalProject/index.html">Home</a>
+	  <!-- <a href="https://i6.cims.nyu.edu/~lm4203/FinalProject/about.html"">About</a> -->
+	  <a href="https://i6.cims.nyu.edu/~lm4203/FinalProject/miniprograms.html">Mini Programs</a>
+	  <a href="https://i6.cims.nyu.edu/~lm4203/FinalProject/photogallery.html">Photo Gallery</a>
+	  <a href="https://i6.cims.nyu.edu/~lm4203/FinalProject/videos.html">Videos</a>
+	  <a href="https://i6.cims.nyu.edu/~lm4203/FinalProject/webdesign.html">Web </br>Design</a>
+	  <!-- <a href="https://i6.cims.nyu.edu/~lm4203/FinalProject/contact.html">Contact</a> -->
+	</div>
+
+	<span style="font-size:10px;cursor:pointer" onclick="openNav()"><img src="img/homebutton.png" style="width:40px; position:fixed; right: 15px; top: 15px;" alt="home button"></span>
+	</nav>
+	</header>
+	
+	<h1>Web Design</h1>
+	<h6>This page shows some of my works from the Introduction to Web Design. Each site is mainly written by HMTL and CSS with some Javascript for animation. This portfolio is also mainly constructed from my final project in the course.</h6>
+	</br>
+	
+	<div class="flex-container">
+  		<div class="flex-item-left">
+  			<h3>Photoshop: A Space Odyssey</h3>
+  			<a target="_blank" href="https://i6.cims.nyu.edu/~lm4203/images/index.html"><img src="img/website1.png" style="width:400px; margin:auto;" alt="Photoshop work website"></a>
+  			</br>
+  			<p>I named the poster A Space Odyssey as my admiration to Stanley Kubrick's film 2001: A Space Odyssey.
+
+In the original image of myself, I was pointing to the Eiffel Tower in Paris. And, in this photoshop work, I edited to point to the Earth, giving the effect of me having a space journey and taking a photo with the Earth in distance. I also added an astronaut's helmet to make it more realistic. Moreover, adding noise to the image as well as the unique font selection make the entire look more retro, mimicking the old-fashioned space posters in 2000s.</p>
+  		</div>
+  		
+  		<div class="flex-item-right">
+  			<h3>Movie: Fire of Love</h3>
+  			<a target="_blank" href="https://i6.cims.nyu.edu/~lm4203/Assignment6/index.html"><img src="img/website2.png" style="width:400px; margin:auto;" alt="Fire of Love website"></a>
+  			</br>
+  			<p>Katia and Maurice Krafft loved two things — each other and volcanoes. For two decades, the daring French volcanologist couple roamed the planet, chasing eruptions and documenting their discoveries. Ultimately, they lost their lives in a 1991 volcanic explosion, leaving a legacy that forever enriched our knowledge of the natural world. Director Sara Dosa and the filmmaking team fashion a lyrical celebration of the intrepid scientists’ spirit of adventure, drawing from the Kraffts’ spectacular archive. FIRE OF LOVE tells a story of primordial creation and destruction, following two bold explorers as they venture into the unknown, all for the sake of love.</p>
+  		</div>
+
+	</div>
+	
+	</br>
+	<!-- Footer -->
+
+	<footer class="footer">
+	<h6>Copyright © iitekol | Design by Maria Ma</h6>
+	</footer>
+	
+
+	
+	</body>
+	
+	<!-- Script -->
+    <script src="script.js"></script>
+</html>

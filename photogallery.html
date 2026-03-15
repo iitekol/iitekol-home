@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<title>Photo Gallery | Iitekol</title>
+		<meta name="generator" content="BBEdit 14.5" />
+		
+		<link rel="stylesheet" type="text/css" href="styles/style.css" />
+		
+		<link rel="preconnect" href="https://fonts.googleapis.com">
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+		<link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@600&family=Trispace&display=swap" rel="stylesheet">
+		
+		
+		<style>
+		.grid-container {
+		
+ 			display: grid;
+  			gap: 10px;
+  			width: 80%;
+  			margin: auto;
+  			padding: 10px;
+  			row-gap: 50px;
+  			grid-template-rows:    repeat(4);
+			grid-template-columns: repeat(3, 1fr);
+		}
+
+		.grid-item {
+  			padding: 10px;
+  			font-size: 30px;
+			margin: auto;
+			font-size:20px;
+			
+		}
+		
+		.grid-item img{
+  			width: 300px; 
+  			height: 300px; 
+  			object-fit: cover;
+  		}
+
+		p{
+		margin-left:30%;
+		margin-right:30%;
+		}
+		
+		h6{
+		font-family: 'Mukta', sans-serif;
+		font-size:15px;
+		margin-left:20%;
+		margin-right:20%;
+		text-align: center;
+		}
+		
+		/* Responsive layout - makes a one column-layout instead of a three-column layout */
+		@media (max-width: 800px) {
+		  .grid-container {
+			grid-template-columns: repeat(1, 1fr);
+			}
+		}
+		
+		/* Responsive layout - makes a one column-layout instead of a two-column layout */
+		@media (min-width: 801px){
+		  .grid-container {
+			grid-template-columns: repeat(2, 1fr);
+			}
+		}
+		
+		/* Responsive layout - makes a one column-layout instead of a two-column layout */
+		@media (min-width: 1200px){
+		  .grid-container {
+			grid-template-columns: repeat(3, 1fr);
+			}
+		}
+		
+		</style>
+		
+	</head>
+	
+	
+	<body>
+	
+	
+	<!-- Header and Navigation -->
+	
+	<header>
+	<a href="https://i6.cims.nyu.edu/~lm4203/FinalProject/index.html"><img src="img/logo.png" alt="logo"></a>
+	</header>
+	
+	<nav>
+	<div id="mySidenav" class="sidenav">
+	  <a href="javascript:void(0)" class="closebtn" onclick="closeNav()">&times;</a>
+	  <a href="https://i6.cims.nyu.edu/~lm4203/FinalProject/index.html">Home</a>
+	  <!-- <a href="https://i6.cims.nyu.edu/~lm4203/FinalProject/about.html"">About</a> -->
+	  <a href="https://i6.cims.nyu.edu/~lm4203/FinalProject/miniprograms.html">Mini Programs</a>
+	  <a href="https://i6.cims.nyu.edu/~lm4203/FinalProject/photogallery.html">Photo Gallery</a>
+	  <a href="https://i6.cims.nyu.edu/~lm4203/FinalProject/videos.html">Videos</a>
+	  <a href="https://i6.cims.nyu.edu/~lm4203/FinalProject/webdesign.html">Web </br>Design</a>
+	  <!-- <a href="https://i6.cims.nyu.edu/~lm4203/FinalProject/contact.html">Contact</a> -->
+	</div>
+
+	<span style="font-size:10px;cursor:pointer" onclick="openNav()"><img src="img/homebutton.png" style="width:40px; position:fixed; right: 15px; top: 15px;" alt="homebutton"></span>
+	</nav>
+		<!-- Intro -->
+	<main>
+	<h1>Photo Gallery</h1>
+	<h6>Starting in high school, I have experienced with different 35mm film cameras and developed my films in darkrooms. From Pentax K1000, to Olympus OM-1, to Leica M6, I always make sure I travel with them. This site shows some of my works during travelling around the world. The films includes but not limits to Kodak Portra 400, Kodak Gold 200, Ektachrome E100. </br>I use the eye of film cameras to see the beauty of this world.</h6></br>
+	
+	
+	<!-- Photos -->
+	<div class="grid-container">
+  	<div class="grid-item item1"><a target="_blank" href="img/photo1.jpg"><img src="img/photo1.jpg" alt="Cannes Film Fest"></a></div>
+  	<div class="grid-item item2"><a target="_blank" href="img/photo2.jpg"><img src="img/photo2.jpg" alt="Cannes Badget and Pin"></a></div>
+	<div class="grid-item item3"><a target="_blank" href="img/photo3.jpg"><img src="img/photo3.jpg" alt="Cannes People"></a></div>
+	<div class="grid-item item4"><a target="_blank" href="img/photo4.jpg"><img src="img/photo4.jpg" alt="Venice Bridge"></a></div>
+  	<div class="grid-item item5"><a target="_blank" href="img/photo5.jpg"><img src="img/photo5.jpg" alt="Venice couple"></a></div>
+	<div class="grid-item item6"><a target="_blank" href="img/photo6.jpg"><img src="img/photo6.jpg" alt="Flowers in botanic garden"></a></div>
+	<div class="grid-item item7"><a target="_blank" href="img/photo7.jpg"><img src="img/photo7.jpg" alt="Tree in Storm King Art Center"></a></div>
+  	<div class="grid-item item8"><a target="_blank" href="img/photo8.jpg"><img src="img/photo8.jpg" alt="Tree in Washington University"></a></div>
+	<div class="grid-item item9"><a target="_blank" href="img/photo9.JPG"><img src="img/photo9.JPG" alt="Seattle Skyline"></a></div>
+	<div class="grid-item item10"><a target="_blank" href="img/photo10.JPG"><img src="img/photo10.JPG" alt="NYC skyline"></a></div>
+  	<div class="grid-item item11"><a target="_blank" href="img/photo11.jpg"><img src="img/photo11.jpg" alt="Sea wave"></a></div>
+	<div class="grid-item item12"><a target="_blank" href="img/photo12.jpg"><img src="img/photo12.jpg" alt="Ship in Montauk"></a></div>
+	</div>
+	
+	
+	</br>
+	</main>
+	
+	</br>
+	<!-- Footer -->
+
+	<footer class="footer">
+	<h6>Copyright © iitekol | Design by Maria Ma</h6>
+	</footer>
+	
+
+	
+	</body>
+	
+	<!-- Script -->
+    <script src="script.js"></script>
+</html>
